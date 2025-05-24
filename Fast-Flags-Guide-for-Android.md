@@ -1,4 +1,3 @@
-#
 > [!CAUTION]
 > FastFlags are super powerful. Messing with them without knowing what you’re doing can break things, cause crashes, or make Roblox behave weirdly. So be careful. only change them if you really know what you're doing or you’re following trusted instructions.
 #
