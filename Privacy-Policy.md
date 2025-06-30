@@ -10,4 +10,4 @@ Chevstrap interacts with **Roblox** for:
 These operations are performed entirely on your device and **never transmit, share, or upload any data to external servers or third parties**
 
 ## Optional functionality
-If you have enabled the option to use activity tracking, Chevstrap interacts with ipinfo.io to provide you with a rough identification of your server's geographic location through its IP address.
+If you enable activity tracking, Chevstrap will interact with ipinfo.io to provide a rough estimate of the **Roblox game server’s** geographic location based on its IP address.
