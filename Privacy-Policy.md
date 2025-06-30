@@ -1,6 +1,6 @@
 Welcome to Chevstrap (referred to as “we,” “us,” or “our”). We respect your privacy and are committed to protecting your personal data.
 
-We do **not** collect any personally identifiable or sensitive information.
+We do **not** collect, process, or store any personally identifiable or sensitive information
 
 ## Essential Functionality
 Chevstrap interacts with **Roblox** for:
