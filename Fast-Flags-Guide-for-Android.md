@@ -19,7 +19,7 @@ It’s a super handy tool.
 
 Q: How do I know whether a fast flag supports Android?
 
-A: They’re usually in FVariables or AndroidApp, but sometimes you’ll find them somewhere else too.
+A: It’s usually in FVariables or AndroidApp, but sometimes you’ll find it somewhere else too.
 
 *Let's take a look at presets.*
 
