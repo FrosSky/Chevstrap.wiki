@@ -4,8 +4,8 @@ We do **not** collect any personally identifiable or sensitive information. Chev
 
 ## Essential Functionality
 Chevstrap interacts with **Roblox** for:
-- Obtaining app behaviour settings
 - Check access to the Roblox Client app directory on your device
+- Obtaining app behaviour settings
 
 These operations are local and do not involve sending data externally.
 
