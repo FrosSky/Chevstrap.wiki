@@ -6,9 +6,9 @@
 
 List types of Fast Flags:
 
-- FFlag – simple on/off switch
+- FFlag – a true or false (boolean)
 
-- FInt – a number value
+- FInt – a whole number
 
 - FFloat – a decimal number
 
