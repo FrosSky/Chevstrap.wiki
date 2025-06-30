@@ -15,10 +15,9 @@ There are different types of FastFlags:
 
 - FString – a text setting
 
-Chevstrap makes it way easier to work with FastFlags, especially on Android. It gives you a simple interface to view, edit, and apply FastFlags safely. It’s a handy tool for advanced users.
+Chevstrap makes it way easier to work with Fast Flags, especially on Android. It gives you a simple interface to view, edit, and apply FastFlags safely. It’s a handy tool for advanced users.
 
 *Let's take a look at presets!*
-
 
 # Framerate limit
 Flag Name: ``DFIntTaskSchedulerTargetFps``
