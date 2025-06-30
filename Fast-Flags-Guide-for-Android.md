@@ -1,11 +1,10 @@
 > [!CAUTION]
 > FastFlags are super powerful. Messing with them without knowing what you’re doing can break things, cause crashes, or make Roblox behave weirdly. So be careful. only change them if you really know what you're doing or you’re following trusted instructions.
 #
-**FastFlags** are hidden settings used by Roblox to test out new features before they’re fully released. They let Roblox turn certain things on or off like updates, changes, or other behind-the-scenes improvements without needing to update the whole app.
 
-These flags help developers experiment with changes or slowly roll out new features to a small group of users first. If something goes wrong, they can easily disable the flag without causing problems for everyone.
+**FastFlags** are Roblox's implementation of feature flags, and their intention is for Roblox to remotely alter how aspects of the game engine/client function, without needing to push out a whole new client update every time. 
 
-There are different types of FastFlags:
+List types of Fast Flags:
 
 - FFlag – simple on/off switch
 
@@ -15,9 +14,14 @@ There are different types of FastFlags:
 
 - FString – a text setting
 
-Chevstrap makes it way easier to work with Fast Flags, especially on Android. It gives you a simple interface to view, edit, and apply FastFlags safely. It’s a handy tool for advanced users.
+Chevstrap makes working with Fast Flags a lot easier, especially on Android. It gives you a simple, clean interface to view, edit, and apply them safely.
+It’s a super handy tool.
 
-*Let's take a look at presets!*
+Q: How do I know whether a fast flag supports Android?
+
+A: They’re usually in FVariables or AndroidApp, but sometimes you’ll find them somewhere else too.
+
+*Let's take a look at presets.*
 
 # Framerate limit
 Flag Name: ``DFIntTaskSchedulerTargetFps``
