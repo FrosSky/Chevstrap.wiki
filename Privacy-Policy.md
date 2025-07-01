@@ -1,8 +1,11 @@
 Welcome to Chevstrap (referred to as “we,” “us,” or “our”). We respect your privacy and are committed to protecting your personal data.
 
-We do **not** collect, process or store personally identifiable information or sensitive information under any circumstances. Your privacy is fully respected.
+We do **not** collect, process or store personally identifiable information or sensitive information under any circumstances. your privacy is fully respected.
 
 ## Essential Functionality
+Chevstrap interacts with **Github** for:
+- Check a chevstrap release
+
 Chevstrap interacts with **Roblox** for:
 - Check access to the Roblox client app directory on your device
 - Obtaining app behaviour settings
