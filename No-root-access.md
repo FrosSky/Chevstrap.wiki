@@ -1,7 +1,7 @@
 This is a common issue many people ask, so we’ll walk you through how to do it properly. Make sure to follow these steps carefully so nothing gets confusing.
 
 # NOTE
-- Please be aware that you should have some knowledge of cloning apps, how they work and how to use them. To keep your privacy safe, use cloning apps that are trusted by many people.
+- Please be aware that you should have some knowledge of cloning apps, how they work and how to use them. To keep your privacy safe, use cloning apps that are trusted and make sure to review their privacy policy.
 
 First, open your cloning app and find "Roblox" then clone it. After cloning it, then clone both Roblox and Chevstrap. you need to clone both apps, not just one. If you still get a message about root access not working, that could mean the clone app you’re currently using isn’t fully supported on your device (phone or tablet).
 
