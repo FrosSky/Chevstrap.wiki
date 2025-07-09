@@ -1,1 +1,1 @@
-Welcome to the Chevstrap wiki!
+Welcome to the Chevstrap Wiki! Here you’ll find tips on how to use Chevstrap, get the most out of it, fix common issues, and more.
