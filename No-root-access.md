@@ -7,4 +7,4 @@ First, open your cloning app and clone both Roblox and Chevstrap. You need to cl
 
 Q: Why do i need a clone app?
 
-A: Android is now very strict. In fact, iOS is even stricter when it comes to file access. regular apps including chevstrap itself can no longer access other apps's directories. They are protected by android. The most reliable way around this is to use a clone app, which runs in a virtual environment that Chevstrap can properly access without requiring root.
+A: Android is now very strict. In fact, iOS is even stricter when it comes to file access. regular apps including chevstrap itself can no longer access other apps's directories. These directories are protected by the operating system. The most reliable way around this is to use a clone app, which runs in a virtual environment that Chevstrap can properly access without requiring root.
