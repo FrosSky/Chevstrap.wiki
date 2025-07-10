@@ -7,3 +7,6 @@ Welcome to the Chevstrap Wiki! Here you’ll find tips on how to use Chevstrap, 
 
 ## Chevstrap Exception
 - [No root access](https://github.com/FrosSky/Chevstrap/wiki/No-root-access)
+
+## Roblox Issues
+- [Roblox Crash & Launch Issues (Android)](https://github.com/FrosSky/Chevstrap/wiki/Roblox-Crash-&-Launch-Issues-(Android))
