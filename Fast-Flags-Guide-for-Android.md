@@ -10,8 +10,6 @@ List types of Fast Flags:
 
 - FInt – a whole number
 
-- FFloat – a decimal number
-
 - FString – a text setting
 
 Chevstrap makes working with Fast Flags a lot easier, especially on Android. It gives you a simple, clean interface to view, edit, and apply them safely.
