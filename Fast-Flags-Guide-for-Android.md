@@ -17,7 +17,7 @@ It’s a super handy tool.
 
 Q: How do I know whether a fast flag supports Android?
 
-A: It’s usually in FVariables or AndroidApp, but sometimes you’ll find it somewhere else too.
+A: It’s usually in FVariables or  [AndroidApp](https://clientsettings.roblox.com/v2/settings/application/AndroidApp), but sometimes you’ll find it somewhere else too.
 
 *Let's take a look at presets.*
 
