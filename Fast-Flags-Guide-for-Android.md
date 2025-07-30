@@ -22,6 +22,8 @@ A: It’s usually in FVariables or  [AndroidApp](https://clientsettings.roblox.c
 *Let's take a look at presets.*
 
 # Framerate limit
-Flag Name: ``DFIntTaskSchedulerTargetFps``
+Relevant flag(s): ``DFIntTaskSchedulerTargetFps``
 
-Framerate limit on Android games is kind of like setting a speed cap for how fast your game updates the screen. Say it’s set to 60 FPS. that means your game won’t show more than 60 frames every second, even if your android could handle more.
+This flag allows you to change the FPS cap to a specific value that Roblox may not let you be able to choose with the built-in capper.
+
+Setting it to zero will effectively disable the use of the option, and the standard built-in capper will apply.
