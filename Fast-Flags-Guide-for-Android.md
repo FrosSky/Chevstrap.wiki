@@ -22,3 +22,14 @@ Relevant flag(s): ``DFIntTaskSchedulerTargetFps``
 This flag allows you to change the FPS cap to a specific value that Roblox may not let you be able to choose with the built-in capper.
 
 Setting it to zero will effectively disable the use of the option, and the standard built-in capper will apply.
+
+>[!CAUTION]
+>This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, including but not limited to:
+
+increased network latency
+crashes when teleporting/joining games
+It doesn't happen for everyone, but at least check if it happens for you.
+>
+>Besides, some games may use your framerate for carefully timing stuff, which raising this higher than 60 can affect.
+>
+>If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
