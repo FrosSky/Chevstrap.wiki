@@ -1,8 +1,7 @@
 > [!CAUTION]
-> FastFlags are super powerful. Messing with them without knowing what you’re doing can break things, cause crashes, or make Roblox behave weirdly. So be careful. only change them if you really know what you're doing. 
-
-FastFlags on Android work differently than on PC. Most PC FastFlags aren’t compatible with Android and can cause things like black screens, crashes, or unexpected issues.
-
+> FastFlags are super powerful. Messing with them without knowing what you’re doing can break things, cause crashes, or make Roblox behave weirdly. So be careful. only change them if you really know what you're doing.
+>
+>FastFlags on Android work differently than on PC. Most PC FastFlags aren’t compatible with Android and can cause things like black screens, crashes, or unexpected issues.
 
 **FastFlags** are Roblox's implementation of feature flags, and their intention is for Roblox to remotely alter how aspects of the game engine/client function, without needing to push out a whole new client update every time.
 
