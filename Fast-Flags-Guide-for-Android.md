@@ -23,6 +23,8 @@ This flag allows you to change the FPS cap to a specific value that Roblox may n
 
 Setting it to zero will effectively disable the use of the option, and the standard built-in capper will apply.
 
+If you're one of those people who are looking to get the highest framerate that you can, you may find that you can't go any higher than 240 FPS. Roblox limits FPS to 240 since it's physics engine runs at 240 Hz. Going higher can cause instability, so Roblox cap it at 240 FPS.
+
 >[!CAUTION]
 >This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, including but not limited to:
 > - increased network latency
