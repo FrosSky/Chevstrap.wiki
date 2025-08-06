@@ -9,7 +9,7 @@ Chevstrap interacts with **Github** for:
 Chevstrap interacts with **Roblox** for:
 - Obtaining app behaviour settings
 
-Chevstrap interacts with **A Clone App* for:
+Chevstrap interacts with **A Clone App** for:
 - Access the Roblox client app directory stored by the clone app on your device.
 
 Chevstrap interacts with the **Google Play Store** for:
