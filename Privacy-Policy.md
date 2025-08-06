@@ -17,5 +17,5 @@ Chevstrap interacts with the **Google Play Store** for:
 
 These operations are performed entirely on your device and **never transmit, share, or upload any data to external servers or third parties**.
 
-## Optional functionality
+## Optional Functionality
 If you enable activity tracking, Chevstrap will interact with ipinfo.io to provide a rough estimate of the **Roblox game server’s** geographic location based on its IP address.
