@@ -10,7 +10,7 @@ Chevstrap interacts with **Roblox** for:
 - Check access to the Roblox client app directory on your device
 - Obtaining app behaviour settings
 
-Chevstrap interacts with **Google Play Store** for:
+Chevstrap interacts with the **Google Play Store** for:
 - Checking for updates on the Roblox app client
 
 These operations are performed entirely on your device and **never transmit, share, or upload any data to external servers or third parties**.
