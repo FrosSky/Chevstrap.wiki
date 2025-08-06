@@ -9,6 +9,7 @@ Chevstrap interacts with **Github** for:
 Chevstrap interacts with **Roblox** for:
 - Check access to the Roblox client app directory on your device
 - Obtaining app behaviour settings
+- Checking for updates on the Roblox app client
 
 These operations are performed entirely on your device and **never transmit, share, or upload any data to external servers or third parties**
 
