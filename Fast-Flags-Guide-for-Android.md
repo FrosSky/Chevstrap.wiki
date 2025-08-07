@@ -45,3 +45,10 @@ When enabled, this flag drastically reduces the time Roblox waits for those imag
 >[!WARNING]
 >This flag reduces the timeout value to "1" second, whereas the default value is "12" seconds.
 As a result, any player thumbnails that take longer than 1 second to load will be skipped or will load after the loading screen has completed.
+
+# Display FPS
+Relevant flag(s): ``FFlagDebugDisplayFPS``
+
+This is a boolean FastFlag. When enabled, it displays the current Frames Per Second (FPS) on the screen while running Roblox.
+
+Primarily intended for debugging and performance monitoring, this flag helps developers or advanced users monitor rendering performance in real time.
