@@ -37,6 +37,7 @@ It doesn't happen for everyone, but at least check if it happens for you.
 
 # Faster Loading
 Relevant flag(s): ``FStringGetPlayerImageDefaultTimeout``
+
 This is a string-based FastFlag that controls the timeout duration for loading player images such as avatars and headshots.
 
 When enabled, this flag drastically reduces the time Roblox waits for those images to load. It reduces loading delays, especially on slower networks or lower-end systems.
