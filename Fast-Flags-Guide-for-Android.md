@@ -51,4 +51,4 @@ Relevant flag(s): ``FFlagDebugDisplayFPS``
 
 This is a boolean FastFlag. When enabled, it displays the current Frames Per Second (FPS) on the screen while running Roblox.
 
-Primarily intended for debugging and performance monitoring, this flag helps developers or advanced users monitor rendering performance in real time.
+Primarily intended for performance monitoring, this flag helps users track rendering performance in real time, especially on Android devices.
