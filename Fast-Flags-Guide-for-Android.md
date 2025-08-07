@@ -42,4 +42,5 @@ This is a string-based FastFlag that controls the timeout duration for loading p
 When enabled, this flag drastically reduces the time Roblox waits for those images to load. It reduces loading delays, especially on slower networks or lower-end systems.
 
 >[!WARNING]
->This flag decreases the timeout value from the default of "12" seconds to "1" second. As a result, player thumbnails that take longer than 1 second to load will be skipped or load later in-game.
+>This flag reduces the timeout value to "1" second, whereas the default value is "12" seconds.
+As a result, any player thumbnails that take longer than 1 second to load will be skipped or will load after the loading screen has completed.
