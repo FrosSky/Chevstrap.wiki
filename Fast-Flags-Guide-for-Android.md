@@ -34,3 +34,9 @@ It doesn't happen for everyone, but at least check if it happens for you.
 >If you encounter any issues, set the framerate limit as 0 to set it back to defaults, and see if your issues are resolved.
 >
 >If you're one of those people who are looking to get the highest framerate, you may find that you can't go any higher than 240 FPS. Roblox limits FPS to 240 since it's physics engine runs at 240 Hz. Going higher can cause instability, so Roblox cap it at 240 FPS.
+
+# Faster Loading
+Relevant flag(s): ``FStringGetPlayerImageDefaultTimeout``
+This is a string-based FastFlag that controls the timeout duration for loading player images such as avatars and headshots.
+
+When enabled, this flag drastically reduces the time Roblox waits for those images to load. It reduces loading delays, especially on slower networks or lower-end systems.
