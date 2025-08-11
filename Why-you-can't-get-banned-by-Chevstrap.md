@@ -4,6 +4,6 @@ Ban waves are typically a form of moderation implemented by Roblox against users
 
 ## Addressing False Claims
 
-Unfortunately, misinformation is being spread, and some people are wrongly blaming Chevstrap.
+Unfortunately, misleading information is spreading, and some people are wrongly blaming Chevstrap. We are not part of Roblox's moderation team; we are simply the Roblox Launcher, just a tool. Chevstrap also has its own anti-cheat system.
 
 Chevstrap uses Fast Flags, which are part of the official Roblox client. These flags are applied by modifying the ClientAppSettings.json file.
