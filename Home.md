@@ -4,6 +4,7 @@ Welcome to the Chevstrap Wiki! Here you’ll find tips on how to use Chevstrap, 
 
 ## Feature Documentation
 - Fast Flags Guide for Android [(View Page)](https://github.com/FrosSky/Chevstrap/wiki/Fast-Flags-Guide-for-Android)
+- Why you can't get banned by Chevstrap [(View Page)](https://github.com/FrosSky/Chevstrap/wiki/Why-you-can't-get-banned-by-Chevstrap)
 
 ## Chevstrap Exception
 - No root access [(View Page)](https://github.com/FrosSky/Chevstrap/wiki/No-root-access)
