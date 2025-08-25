@@ -2,7 +2,7 @@ This page is intended to address the ban waves, especially for those who may enc
 
 Ban waves are typically a form of moderation implemented by Roblox against users who violate its Terms of Service (TOS). Roblox uses an internal anti-cheat system to detect unauthorized tools and third-party activity. Whenever someone exploits or abuses the platform, detection is always effective, but ban waves can be delayed.
 
-## Addressing False Claims
+## Addressing Misconceptions
 
 Unfortunately, misleading information is spreading, and some people are wrongly blaming Chevstrap. We are not part of the Roblox moderation team, we are simply the Roblox Launcher, just a tool. Chevstrap also has its own anti-cheat system. If you see someone saying that Chevstrap will get you banned, just ignore them and don't believe that nonsense.
 
