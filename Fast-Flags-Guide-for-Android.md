@@ -26,6 +26,7 @@ Setting it to zero will effectively disable the use of the option, and the stand
 >[!CAUTION]
 >This is actually doing more than just raising your framerate limit. So, there's a very rare chance that configuring this may cause unintended side-effects, including but not limited to:
 > - increased network latency
+> - increased device heat
 > - crashes when teleporting/joining games
 It doesn't happen for everyone, but at least check if it happens for you.
 >
