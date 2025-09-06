@@ -6,4 +6,5 @@ This is a common question a lot of people ask, so we’re going to walk you thro
 First, set up your virtual app environment and add both Roblox and Chevstrap to it. You need to include both apps, not just one. Run Chevstrap inside the same virtual environment. If you still get a message saying no directory access, it could mean the virtual app environment isn’t fully supported on your device.
 
 Q: Why do i need a virtual app environment?
+
 A: Android is now very strict.
