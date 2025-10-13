@@ -11,4 +11,4 @@ Unfortunately, misleading information is spreading, and some people are mistaken
 Chevstrap uses Fast Flags, which are part of the official Roblox client. These flags are applied by modifying the ClientAppSettings.json file.
 
 ## Disclaimer
-Users who violate Roblox’s Terms of Service may still be subject to moderation.
+Anyone who violate Roblox’s Terms of Service may still be subject to moderation.
