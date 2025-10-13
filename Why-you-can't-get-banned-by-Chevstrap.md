@@ -6,10 +6,13 @@ Ban waves are a moderation action taken by Roblox against people who violate its
 
 ## Addressing Misconceptions
 
-Unfortunately, some misleading information has been spreading, and a few people have been wrongly blaming Chevstrap. To clarify, Chevstrap isn’t affiliated with Roblox in any way. It’s simply a Roblox launcher that’s built to enhance your experience on Android.
+Unfortunately, some misleading information has been spreading, and some have mistakenly blamed Chevstrap. Here is a screenshot showing the claim that Chevstrap could get you banned:
 
-Chevstrap also includes its own anti-cheat system, which can identify modified Roblox clients and block them. The statement claiming that Chevstrap can get you banned is false.
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/bbeb2267-685b-4999-a30c-5a4332615e54" />
 
+For clarification, Chevstrap isn’t affiliated with Roblox in any way. It’s simply a Roblox launcher that’s built to enhance your experience on Android. And The statement claiming that Chevstrap can get you banned is false.
+
+Chevstrap also includes its own anti-cheat system, which can identify modified Roblox clients and block them.
 Chevstrap uses Fast Flags, an official feature of the Roblox client, which are configured through the ****ClientAppSettings.json**** file.
 
 ## Disclaimer
