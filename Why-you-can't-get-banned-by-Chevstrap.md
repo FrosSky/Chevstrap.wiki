@@ -6,7 +6,7 @@ Ban waves are a moderation action taken by Roblox against people who violate its
 
 ## Addressing Misconceptions
 
-Unfortunately, misleading information is spreading, and some people are mistakenly blaming Chevstrap. Chevstrap is not affiliated with Roblox itself, we are simply the Roblox Launcher, just a tool. 
+Unfortunately, some misleading information has been spreading, and a few people have been wrongly blaming Chevstrap. To clarify, Chevstrap isn’t affiliated with Roblox in any way. It’s simply a Roblox launcher that’s built to enhance your experience.
 
 Chevstrap also has its own anti-cheat system that can identify and block any modified Roblox client. Don’t worry about claims that Chevstrap can get you banned, those aren’t true.
 
