@@ -8,7 +8,7 @@ Ban waves are a moderation action taken by Roblox against people who violate its
 
 Unfortunately, some misleading information has been spreading, and some have mistakenly blamed Chevstrap. Here is a screenshot showing the claim that Chevstrap could get you banned:
 
-<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/bbeb2267-685b-4999-a30c-5a4332615e54" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/170396d4-cd7d-455f-8dff-cb34b699ec81" />
 
 For clarification, Chevstrap is not affiliated with Roblox in any way. It is simply a Roblox launcher designed to enhance your experience on Android. Any claims that Chevstrap can get you banned are false.
 
