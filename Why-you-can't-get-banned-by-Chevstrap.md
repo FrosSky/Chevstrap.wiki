@@ -10,7 +10,7 @@ Unfortunately, some misleading information has been spreading, and a few people 
 
 Chevstrap also has its own anti-cheat system that can identify and block any modified Roblox client. Don’t worry about claims that Chevstrap can get you banned, those aren’t true.
 
-Chevstrap uses Fast Flags, which are part of the official Roblox client. These flags are applied by modifying the ****ClientAppSettings.json**** file.
+Chevstrap uses Fast Flags, an official feature of the Roblox client, which are configured through the ****ClientAppSettings.json**** file.
 
 ## Disclaimer
 Anyone who violate Roblox’s Terms of Service may still be subject to moderation.
