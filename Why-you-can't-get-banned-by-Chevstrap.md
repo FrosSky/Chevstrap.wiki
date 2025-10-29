@@ -1,4 +1,4 @@
-This page is intended to clarify concerns about Roblox ban waves, especially for those who may encounter misinformation or misleading claims. If you are worried about Chevstrap’s involvement, this page will address your questions.
+This page is intended to clarify common concerns regarding Roblox ban waves, particularly for users who may encounter misinformation or misleading claims. The following describes how ban waves are implemented and the factors that lead to them. If you are concerned about Chevstrap’s involvement, this page describes its role, or lack of involvement, in these moderation actions and addresses any related questions you may have.
 
 ## An Overview of Ban Waves
 
