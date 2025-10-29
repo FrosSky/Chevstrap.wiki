@@ -13,7 +13,7 @@ Unfortunately, some misleading information has been spreading, and some have mis
 For clarification, Chevstrap is not affiliated with Roblox in any way. It is simply a Roblox launcher designed to enhance your experience on Android. Any claims that Chevstrap can get you banned are false.
 
 Chevstrap also includes its own anti-cheat system, which can identify modified Roblox clients and block them.
-Chevstrap uses Fast Flags, an official feature of the Roblox client, which are configured through the ****ClientAppSettings.json**** file. Manipulating any cache files is considered a form of client modification and is strictly bannable. Chevstrap does not manipulate any cache files, and manipulating them is strictly prohibited.
+Chevstrap uses Fast Flags, an official feature of the Roblox client, which are configured through the ****ClientAppSettings.json**** file. An alternative such as manipulating any cache files is considered a form of client modification and is strictly bannable. Chevstrap does not manipulate any cache files, and manipulating them is strictly prohibited.
 
 ## Disclaimer
 Anyone who violate Roblox’s Terms of Service may still be subject to moderation.
