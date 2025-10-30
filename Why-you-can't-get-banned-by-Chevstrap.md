@@ -4,7 +4,7 @@ This page is intended to clarify common concerns regarding Roblox ban waves, par
 
 Ban waves are moderation actions conducted by Roblox against users who violate its Terms of Service (TOS), often affecting a large number of people at once. These actions are typically initiated using Roblox’s internal anti-cheat systems, which automatically identify the use of unauthorized tools or modified clients. 
 
-In some cases, ban waves may take place after a delay following a Terms of Service violation. A delay in moderation actions may cause confusion, with some users mistakenly believing that Chevstrap is responsible for these bans. In fact, the bans arise from exploiting or participating in other prohibited activities that breach Roblox’s Terms of Service.
+In some cases, ban waves may take place after a delay following a Terms of Service violation. A delay in moderation actions may cause confusion, with some users mistakenly believing that Chevstrap is responsible for these bans. In fact, the bans arise from exploiting or participating in other prohibited activities that violate Roblox’s Terms of Service.
 
 ## Addressing Misconceptions
 
