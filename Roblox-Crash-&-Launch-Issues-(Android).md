@@ -2,7 +2,7 @@ If you’re experiencing Roblox crashes or Roblox doesn’t appear when it’s s
 
 To help identify the cause, please follow these steps:
 
-- Try opening Roblox without using any clone app.
+- Try opening Roblox without using any virtual app.
 
 - If Roblox still crashes or fails to launch, the problem is likely with Roblox itself.
 
