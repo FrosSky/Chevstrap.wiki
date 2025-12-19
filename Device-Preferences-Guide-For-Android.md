@@ -1,0 +1,1 @@
+**Device Preferences** are curated settings used by the Roblox client to control how the application behaves on a specific device, without affecting other devices or accounts. They are configured through GlobalBasicSettings_13.xml.
