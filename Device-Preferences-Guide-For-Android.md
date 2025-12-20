@@ -4,4 +4,10 @@
 Relevant setting(s): ``ReducedMotion``
 Type of setting(s): ``Bool``
 
-When enabled, Reduce Motion reduces subtle environmental motion effects, such as grass and similar elements, causing them to move less or stop moving entirely.
+When enabled, reduce motion reduces subtle environmental motion effects, such as grass and similar elements, causing them to move less or stop moving entirely.
+
+# Haptics
+Relevant setting(s): ``HapticStrength``
+Type of setting(s): ``Int``
+
+Controls haptic feedback on this device. When enabled, it allows vibrations and other tactile responses to provide a physical sensation during interactions.
