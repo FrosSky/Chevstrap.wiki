@@ -10,4 +10,4 @@ When enabled, reduce motion reduces subtle environmental motion effects, such as
 Relevant setting(s): ``HapticStrength``
 Type of setting(s): ``Int``
 
-Controls haptic feedback on this device. When enabled, it allows vibrations and other tactile responses to provide a physical sensation during interactions.
+When enabled, controls haptic feedback on this device, including vibrations, allowing the device to produce a physical sensation in response to interactions
