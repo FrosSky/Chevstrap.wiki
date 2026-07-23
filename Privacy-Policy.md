@@ -1,4 +1,4 @@
-Welcome to Chevstrap (referred to as “we,” “us,” or “our”). We respect your privacy and are committed to protecting your personal data.
+Welcome to Chevstrap (referred to as “we,” “us,” or “our”). We respect your privacy and are committed to being transparent about how the Chevstrap works and what information it uses.
 
 We do **not** collect, process or store personally identifiable information or sensitive information under any circumstances. your privacy is fully respected.
 
