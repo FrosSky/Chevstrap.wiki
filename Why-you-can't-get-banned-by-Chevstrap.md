@@ -12,7 +12,7 @@ Unfortunately, some misleading information has been spreading, and some have mis
 
 <img width="500" height="200" alt="image" src="https://github.com/user-attachments/assets/170396d4-cd7d-455f-8dff-cb34b699ec81" />
 
-For clarification, Chevstrap is not affiliated with Roblox in any way. It is simply a Roblox launcher designed to enhance your experience on Android. Any claims that Chevstrap can get you banned are false.
+Any claims that Chevstrap can get you banned are false.
 
 Chevstrap does not touch the Roblox client process whatsoever. It’s completely clean and non-invasive. It does not behave like exploits do, so none of the detection systems that apply to exploits apply to Chevstrap. It only interacts with local files used by the Roblox client, which is harmless. If this were a security issue, Roblox could easily prevent it.
 
