@@ -14,7 +14,7 @@ Unfortunately, some misleading information has been spreading, and some have mis
 
 Any claims that Chevstrap can get you banned are false.
 
-Chevstrap does not touch the Roblox client process whatsoever. It’s completely clean and non-invasive. It does not behave like exploits do, so none of the detection systems that apply to exploits apply to Chevstrap. It only interacts with local files used by the Roblox client, which is harmless. If this were a security issue, Roblox could easily prevent it.
+Chevstrap does not touch the Roblox client process whatsoever. It’s completely clean and non-invasive. It does not behave like exploits do, so Chevstrap is not designed to trigger Roblox's internal anti-cheat. It only interacts with local files used by the Roblox client, which is harmless. If this were a security issue, Roblox could easily prevent it.
 
 Additionally, when launching Roblox through Chevstrap, if your Roblox installation has been modified in a way that resembles exploit-related tampering, Chevstrap will refuse to launch it. This is an extra safety measure to help ensure Chevstrap is only used with a clean, unmodified Roblox installation.
 
