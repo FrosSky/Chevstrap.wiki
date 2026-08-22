@@ -4,19 +4,17 @@ A **Virtual Space** can refer to a specific app, but here it is used as a genera
 ## NOTE
 
 * A Virtual Space may have access to the apps and data running inside it. For privacy, use a Virtual Space from a provider you trust and check its privacy policy before using it.
-* Make sure both **Chevstrap** and **Roblox** are added to the same Virtual Space.
-* The Virtual Space must support shared directory access between apps.
 
-## Setup
+## Getting Started
 
-1. Add **Roblox** and **Chevstrap** to the same Virtual Space.
-2. Open Chevstrap from inside the Virtual Space.
-3. Make sure the Virtual Space allows Chevstrap to access Roblox's directories.
+1. Download and install a Virtual Space that supports shared directory access between apps.
+2. Add Roblox and Chevstrap to the same Virtual Space.
+3. Run Chevstrap inside the Virtual Space.
 
-Android normally keeps each app's files separate, so Chevstrap can't access Roblox's directories directly. Some Virtual Spaces let apps in the same environment share access to certain directories.
+After doing this, Chevstrap should be able to access Roblox's directories normally.
 
 ## Troubleshooting
 
-If Chevstrap still says that it cannot access Roblox's directory, the Virtual Space you're using may not support the required directory access or may not work properly with your device.
+If Chevstrap still can't access Roblox's directories, make sure your Virtual Space supports shared directory access between apps and works properly on your device.
 
-Try a different Virtual Space that supports sharing directories between apps.
+Some Virtual Spaces may restrict access to other apps directories, even when both apps are running in the same environment. If this is the case, try a different Virtual Space that supports shared directory access between apps.
