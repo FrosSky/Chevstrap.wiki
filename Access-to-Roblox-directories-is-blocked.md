@@ -13,7 +13,7 @@ A **Virtual Space** can refer to a specific app, but here it is used as a genera
 2. Open Chevstrap from inside the Virtual Space.
 3. Make sure the Virtual Space allows Chevstrap to access Roblox's directories.
 
-Android normally keeps each app's files separate, which prevents Chevstrap from accessing Roblox's directories directly. Some Virtual Spaces provide their own way for apps running inside the same environment to share access to certain directories.
+Android normally keeps each app's files separate, so Chevstrap can't access Roblox's directories directly. Some Virtual Spaces let apps in the same environment share access to certain directories.
 
 ## Troubleshooting
 
