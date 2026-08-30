@@ -10,6 +10,4 @@ To help identify the cause, please follow these steps:
 
 We are **not** affiliated or sponsored by any virtual app, so we apologize if we’re unable to resolve crashes or launch issues caused by virtual apps.
 
-Keep in mind, Chevstrap is built differently from Bloxstrap, and messing with Fast Flags can cause issues if you’re not sure how to use them right. You can learn more here: [Fast Flags Guide for Android](https://github.com/FrosSky/Chevstrap/wiki/Fast-Flags-Guide-for-Android).
-
 if the issue is caused by Chevstrap, please [submit an issue here](https://github.com/FrosSky/Chevstrap/issues/new/choose).
