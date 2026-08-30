@@ -14,6 +14,6 @@ Chevstrap interacts with **A Virtual App** for:
 ## Optional Functionality
 Chevstrap may interact with Discord for Discord Rich Presence (RPC). If you choose to use this feature, Chevstrap will:
 - Connect to Discord through the Discord Gateway.
-- Display and update your Roblox activity using Discord Rich Presence while playing a Roblox game, which may stop when you leave the game.
+- Display and update your Roblox activity with Discord Rich Presence while playing a Roblox game, which may stop when you leave the game.
 
 Chevstrap may interact with Roblox for getting info about what you’re playing for activity tracking features. It also uses ipinfo.io to estimate the approximate location of the **Roblox game server** based on its IP address.
