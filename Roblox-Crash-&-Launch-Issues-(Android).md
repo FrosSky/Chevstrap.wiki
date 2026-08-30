@@ -6,7 +6,7 @@ To help identify the cause, please follow these steps:
 
 - If Roblox still crashes or fails to launch, the problem is likely with Roblox itself.
 
-- If Roblox works fine without a clone app, then the issue might be caused by Chevstrap or the clone app.
+- If Roblox works fine without a virtual app, then the issue might be caused by Chevstrap or the clone app.
 
 We are **not** affiliated or sponsored by any clone app, so we apologize if we’re unable to resolve crashes or launch issues caused by virtual apps.
 
