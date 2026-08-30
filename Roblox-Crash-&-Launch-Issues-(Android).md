@@ -9,5 +9,3 @@ To help identify the cause, please follow these steps:
 - If Roblox works fine without a virtual app, then the issue might be caused by Chevstrap or the clone app.
 
 We are **not** affiliated or sponsored by any virtual app, so we apologize if we’re unable to resolve crashes or launch issues caused by virtual apps.
-
-if the issue is caused by Chevstrap, please [submit an issue here](https://github.com/FrosSky/Chevstrap/issues/new/choose).
