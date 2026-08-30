@@ -8,7 +8,7 @@ To help identify the cause, please follow these steps:
 
 - If Roblox works fine without a virtual app, then the issue might be caused by Chevstrap or the clone app.
 
-We are **not** affiliated or sponsored by any clone app, so we apologize if we’re unable to resolve crashes or launch issues caused by virtual apps.
+We are **not** affiliated or sponsored by any virtual app, so we apologize if we’re unable to resolve crashes or launch issues caused by virtual apps.
 
 Keep in mind, Chevstrap is built differently from Bloxstrap, and messing with Fast Flags can cause issues if you’re not sure how to use them right. You can learn more here: [Fast Flags Guide for Android](https://github.com/FrosSky/Chevstrap/wiki/Fast-Flags-Guide-for-Android).
 
