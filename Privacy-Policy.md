@@ -12,7 +12,7 @@ Chevstrap interacts with **A Virtual App** for:
 - Accessing and managing the Roblox client app directory stored by the virtual app on your device, which is required for certain Chevstrap features to work.
 
 ## Optional Functionality
-Chevstrap may interact with Discord for Discord Rich Presence (RPC). If you choose to use this feature, Chevstrap will:
+Chevstrap may interact with Discord for Discord Rich Presence. If you choose to use this feature, Chevstrap will:
 - Connect to Discord through the Discord Gateway.
 - Display and update your Roblox activity with Discord Rich Presence while playing a Roblox game, which may stop when you leave the game.
 
